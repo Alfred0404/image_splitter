@@ -11,7 +11,7 @@ pip install -r requirements.txt
 ```
 Then run with `python`:
 ```bash
-python image_splitter.py --input_image path/to/image.jpg --num_output 3
+python src/image_splitter.py --input_image path/to/image.jpg --num_output 3
 ```
 
 ### 2. Install as a System Command
